@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="280" viewBox="0 0 472 280" role="img" aria-label="出铁时长分支：24 个邻近工况局部平均、分位数校准与五路分钟融合。">
+<title>出铁时长分支：24 个邻近工况局部平均、分位数校准与五路分钟融合。</title>
+<desc>R146 duration branch. CatBoost averages predictions over perturbations. Full-training and three-fold models share the smoothed output equally. An unperturbed five-fold OOF prediction yields 101 quantile knots for the calibration map F. Five branches are fused in minutes with weights 0.32, 0.16, 0.16, 0.16, and 0.20.</desc>
+<defs>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 Z" fill="#171B1F"/></marker>
+  <marker id="arrow-accent" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 Z" fill="#1D5D8A"/></marker>
+  <marker id="arrow-muted" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 Z" fill="#565E64"/></marker>
+</defs>
+<rect id="background" width="472" height="280" fill="#FFFFFF"/>
+<g id="panel-b-duration-calibration">
+<text x="5" y="24" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="17" font-weight="700" fill="#171B1F" text-anchor="start">(b)</text>
+<text x="36" y="24" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="16" font-weight="600" fill="#171B1F" text-anchor="start">R146 时长校准与融合</text>
+<g id="b-local-perturbation-schematic">
+<line x1="62" y1="94" x2="41.05" y2="92.54" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="41.05" cy="92.54" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="82.95" y2="95.46" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="82.95" cy="95.46" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="31.24" y2="85.18" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="31.24" cy="85.18" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="92.76" y2="102.82" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="92.76" cy="102.82" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="49.14" y2="86.27" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="49.14" cy="86.27" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="74.86" y2="101.73" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="74.86" cy="101.73" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="43.94" y2="75.3" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="43.94" cy="75.3" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="80.06" y2="112.7" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="80.06" cy="112.7" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="52.79" y2="77.38" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="52.79" cy="77.38" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="71.21" y2="110.62" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="71.21" cy="110.62" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="55.89" y2="62.59" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="55.89" cy="62.59" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="68.11" y2="125.41" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="68.11" cy="125.41" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="63.05" y2="79.04" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="63.05" cy="79.04" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="60.95" y2="108.96" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="60.95" cy="108.96" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="68.21" y2="70.82" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="68.21" cy="70.82" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="55.79" y2="117.18" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="55.79" cy="117.18" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="79" y2="65.71" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="79" cy="65.71" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="45" y2="122.29" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="45" cy="122.29" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="75.58" y2="82.19" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="75.58" cy="82.19" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="48.42" y2="105.81" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="48.42" cy="105.81" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="87.36" y2="79.94" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="87.36" cy="79.94" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="36.64" y2="108.06" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="36.64" cy="108.06" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="73.82" y2="91.92" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="73.82" cy="91.92" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="62" y1="94" x2="50.18" y2="96.08" stroke="#D8DDE0" stroke-width="0.8" stroke-linecap="round"/>
+<circle cx="50.18" cy="96.08" r="2.45" fill="#171B1F" stroke="none" stroke-width="1"/>
+<circle cx="62" cy="94" r="4.1" fill="#FFFFFF" stroke="#171B1F" stroke-width="1.05"/>
+<text x="62" y="147" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="14" font-weight="600" fill="#171B1F" text-anchor="middle">12 对高斯扰动</text>
+<text x="62" y="165" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="11.9" font-weight="400" fill="#565E64" text-anchor="middle">0.16σ 扰动 · 分位裁剪</text>
+</g>
+<g id="b-catboost-average">
+<line x1="100" y1="94" x2="122" y2="94" stroke="#171B1F" stroke-width="1.05" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="176" y="85" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="15.5" font-weight="600" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="15.5" fill="#171B1F">CatBoost</tspan></text>
+<text x="177" y="107" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="13.8" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="13.8" fill="#171B1F">½ · 全量组</tspan></text>
+<text x="177" y="125" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="13.8" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="13.8" fill="#171B1F">½ · 三折子集组</tspan></text>
+<line x1="229" y1="99" x2="255" y2="99" stroke="#171B1F" stroke-width="1.05" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="268" y="107" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="19" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="19" fill="#171B1F">u</tspan></text>
+<text x="268" y="126" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="12.8" font-weight="400" fill="#565E64" text-anchor="middle">扰动均值</text>
+</g>
+<g id="b-quantile-map">
+<line x1="287" y1="99" x2="348" y2="99" stroke="#171B1F" stroke-width="1.05" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="410" y="82" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="18" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="18" fill="#171B1F">u + F(u)</tspan></text>
+<line x1="368" y1="89" x2="452" y2="89" stroke="#171B1F" stroke-width="1.05" stroke-linecap="round"/>
+<text x="410" y="110" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="18" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="18" fill="#171B1F">2</tspan></text>
+<text x="410" y="133" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="14.2" font-weight="600" fill="#171B1F" text-anchor="middle">分位数校准</text>
+</g>
+<g id="b-out-of-fold-calibration">
+<rect x="12" y="174" width="8.8" height="4.8" rx="0" fill="#171B1F" stroke="#171B1F" stroke-width="0.65"/>
+<rect x="22.2" y="174" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="32.4" y="174" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="42.6" y="174" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="52.8" y="174" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="12" y="180" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="22.2" y="180" width="8.8" height="4.8" rx="0" fill="#171B1F" stroke="#171B1F" stroke-width="0.65"/>
+<rect x="32.4" y="180" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="42.6" y="180" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="52.8" y="180" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="12" y="186" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="22.2" y="186" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="32.4" y="186" width="8.8" height="4.8" rx="0" fill="#171B1F" stroke="#171B1F" stroke-width="0.65"/>
+<rect x="42.6" y="186" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="52.8" y="186" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="12" y="192" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="22.2" y="192" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="32.4" y="192" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="42.6" y="192" width="8.8" height="4.8" rx="0" fill="#171B1F" stroke="#171B1F" stroke-width="0.65"/>
+<rect x="52.8" y="192" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="12" y="198" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="22.2" y="198" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="32.4" y="198" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="42.6" y="198" width="8.8" height="4.8" rx="0" fill="#FFFFFF" stroke="#D8DDE0" stroke-width="0.65"/>
+<rect x="52.8" y="198" width="8.8" height="4.8" rx="0" fill="#171B1F" stroke="#171B1F" stroke-width="0.65"/>
+<line x1="73" y1="188.5" x2="95" y2="188.5" stroke="#565E64" stroke-width="1" stroke-linecap="round" marker-end="url(#arrow-muted)"/>
+<text x="107" y="185" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="14.1" font-weight="600" fill="#171B1F" text-anchor="start">五折折外预测（未扰动）</text>
+<text x="107" y="205" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.7" font-weight="400" fill="#565E64" text-anchor="start">101 个分位点 → 分布映射 F</text>
+<polyline points="296,199 410,199 410,145" fill="none" stroke="#565E64" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-muted)"/>
+<text x="12" y="220" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="11.8" font-weight="400" fill="#565E64" text-anchor="start">深色：保留折</text>
+</g>
+<g id="b-minute-fusion">
+<line x1="10" y1="229" x2="454" y2="229" stroke="#D8DDE0" stroke-width="0.85" stroke-linecap="round"/>
+<text x="230" y="250" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="15.5" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="15.5" fill="#171B1F">T̂ = 0.32 校准 CatBoost + 0.16 RealMLP + 0.16 EBM</tspan></text>
+<text x="230" y="272" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="15.5" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="15.5" fill="#171B1F">+ 0.16 样条岭回归与树残差 + 0.20 APLR</tspan></text>
+</g>
+</g>
+</svg>

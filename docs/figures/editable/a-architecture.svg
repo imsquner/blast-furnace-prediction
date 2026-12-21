@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="205" viewBox="0 0 952 205" role="img" aria-label="S002 总体架构：R146 预测时长，条件与链式头预测铁量。">
+<title>S002 总体架构：R146 预测时长，条件与链式头预测铁量。</title>
+<desc>S002 overall architecture. R146 predicts tap duration. Two conditional heads use predicted duration for features and inverse transforms. A chain branch estimates its own duration. Tonnes are blended before output.</desc>
+<defs>
+  <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 Z" fill="#171B1F"/></marker>
+  <marker id="arrow-accent" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 Z" fill="#1D5D8A"/></marker>
+  <marker id="arrow-muted" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="7.2" markerHeight="7.2" orient="auto-start-reverse"><path d="M 0 1.2 L 9.2 5 L 0 8.8 Z" fill="#565E64"/></marker>
+</defs>
+<rect id="background" width="952" height="205" fill="#FFFFFF"/>
+<g id="panel-a-architecture">
+<text x="5" y="24" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="17" font-weight="700" fill="#171B1F" text-anchor="start">(a)</text>
+<text x="36" y="24" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="16" font-weight="600" fill="#171B1F" text-anchor="start">S002 双目标预测</text>
+<g id="a-inputs-and-paths">
+<text x="66" y="111" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="14.8" font-weight="600" fill="#171B1F" text-anchor="middle">工况特征</text>
+<text x="66" y="128" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="14" fill="#171B1F">x</tspan><tspan dy="2.52" font-size="9.52" fill="#171B1F">i</tspan><tspan dy="-2.52" font-size="14" fill="#171B1F">（21 维）</tspan></text>
+<text x="66" y="146" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="14" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="14" fill="#171B1F">铁口号  s</tspan><tspan dy="2.52" font-size="9.52" fill="#171B1F">i</tspan></text>
+<polyline points="124,121 146,121" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="146" cy="121" r="2.1" fill="#171B1F" stroke="none" stroke-width="1"/>
+<polyline points="146,121 146,73 178,73" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<polyline points="146,121 146,192 402,192" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<line x1="146" y1="121" x2="427" y2="121" stroke="#171B1F" stroke-width="1.05" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+</g>
+<g id="a-r146">
+<text x="241" y="67" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="15.3" font-weight="600" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="15.3" fill="#171B1F">R146</tspan></text>
+<text x="241" y="87" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.3" font-weight="500" fill="#171B1F" text-anchor="middle">五路时长融合</text>
+<line x1="302" y1="73" x2="337" y2="73" stroke="#1D5D8A" stroke-width="1.35" stroke-linecap="round" marker-end="url(#arrow-accent)"/>
+<circle cx="352" cy="73" r="13" fill="#FFFFFF" stroke="#1D5D8A" stroke-width="1.4"/>
+<text x="352" y="79.2" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="18.5" font-weight="600" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="18.5" fill="#1D5D8A">T̂</tspan></text>
+<line x1="365" y1="73" x2="858" y2="73" stroke="#1D5D8A" stroke-width="1.25" stroke-linecap="round" marker-end="url(#arrow-accent)"/>
+</g>
+<g id="a-conditional-heads">
+<text x="499" y="117" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="14.6" font-weight="600" fill="#171B1F" text-anchor="middle">条件特征</text>
+<text x="499" y="137" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="14.3" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="14.3" fill="#171B1F">x, s, log </tspan><tspan dy="0" font-size="14.3" fill="#1D5D8A">T̂</tspan></text>
+<polyline points="352,86 352,90 499,90 499,99" fill="none" stroke="#1D5D8A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-accent)"/>
+<polyline points="568,121 582,121" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="582,121 582,106 590,106" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<polyline points="582,121 582,154 590,154" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="668.5" y="103" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="14.2" font-weight="600" fill="#171B1F" text-anchor="middle">幂条件网络 ×3</text>
+<text x="668.5" y="121" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="12.3" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="12.3" fill="#565E64">逆变换使用 </tspan><tspan dy="0" font-size="12.3" fill="#1D5D8A">T̂</tspan></text>
+<text x="668.5" y="151" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.8" font-weight="600" fill="#171B1F" text-anchor="middle">对数条件 RealMLP</text>
+<text x="668.5" y="169" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="12.3" font-weight="400" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="12.3" fill="#565E64">逆变换使用 </tspan><tspan dy="0" font-size="12.3" fill="#1D5D8A">T̂</tspan></text>
+</g>
+<g id="a-chain">
+<text x="492.5" y="198" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.9" font-weight="500" fill="#171B1F" text-anchor="middle">链式分支 · 内部独立估时</text>
+</g>
+<g id="a-weighted-sum-and-outputs">
+<polyline points="745,106 782,106 782,134" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="745,154 782,154 782,134" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="575,192 782,192 782,134" fill="none" stroke="#171B1F" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="782" cy="134" r="2.3" fill="#171B1F" stroke="none" stroke-width="1"/>
+<line x1="784" y1="134" x2="800" y2="134" stroke="#171B1F" stroke-width="1.05" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="762" y="101" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.2" font-weight="500" fill="#171B1F" text-anchor="middle">70%</text>
+<text x="762" y="148.5" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.2" font-weight="500" fill="#171B1F" text-anchor="middle">10%</text>
+<text x="762" y="184.5" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.2" font-weight="500" fill="#171B1F" text-anchor="middle">20%</text>
+<circle cx="817" cy="134" r="13.5" fill="#FFFFFF" stroke="#171B1F" stroke-width="1.15"/>
+<text x="817" y="139.7" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="17.2" font-weight="500" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="17.2" fill="#171B1F">Σ</tspan></text>
+<line x1="831.5" y1="134" x2="858" y2="134" stroke="#171B1F" stroke-width="1.3" stroke-linecap="round" marker-end="url(#arrow-ink)"/>
+<text x="900" y="80" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="22.5" font-weight="600" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="22.5" fill="#1D5D8A">T̂</tspan></text>
+<text x="900" y="100" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.2" font-weight="400" fill="#565E64" text-anchor="middle">出铁时长 / min</text>
+<text x="900" y="130" font-family="'STIX Two Text', 'Cambria Math', 'Times New Roman', 'Noto Serif SC', 'SimSun', serif" font-size="24" font-weight="600" text-anchor="middle" xml:space="preserve"><tspan dy="0" font-size="24" fill="#171B1F">Î</tspan></text>
+<text x="900" y="150" font-family="'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif" font-size="13.2" font-weight="400" fill="#565E64" text-anchor="middle">出铁量 / t</text>
+</g>
+</g>
+</svg>

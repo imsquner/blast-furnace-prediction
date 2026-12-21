@@ -1,0 +1,4 @@
+* text=auto eol=lf
+archive/s002/*.py -text
+*.png binary
+*.pdf binary

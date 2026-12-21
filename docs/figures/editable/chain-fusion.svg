@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="122.456693pt" viewBox="0 0 510.23622 122.456693" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-21T20:20:23.405615</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 122.456693
+L 510.23622 122.456693
+L 510.23622 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 137.76378 41.329134
+C 140.334788 41.329134 142.80084 42.350606 144.618818 44.168584
+C 146.436795 45.986561 147.458268 48.452614 147.458268 51.023622
+C 147.458268 53.59463 146.436795 56.060683 144.618818 57.87866
+C 142.80084 59.696638 140.334788 60.71811 137.76378 60.71811
+C 135.192771 60.71811 132.726719 59.696638 130.908741 57.87866
+C 129.090764 56.060683 128.069291 53.59463 128.069291 51.023622
+C 128.069291 48.452614 129.090764 45.986561 130.908741 44.168584
+C 132.726719 42.350606 135.192771 41.329134 137.76378 41.329134
+z
+" clip-path="url(#p75c73f1e1f)" style="fill: #ffffff; stroke: #171b1f; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 275.527559 41.329134
+C 278.098567 41.329134 280.56462 42.350606 282.382597 44.168584
+C 284.200575 45.986561 285.222047 48.452614 285.222047 51.023622
+C 285.222047 53.59463 284.200575 56.060683 282.382597 57.87866
+C 280.56462 59.696638 278.098567 60.71811 275.527559 60.71811
+C 272.956551 60.71811 270.490498 59.696638 268.672521 57.87866
+C 266.854543 56.060683 265.833071 53.59463 265.833071 51.023622
+C 265.833071 48.452614 266.854543 45.986561 268.672521 44.168584
+C 270.490498 42.350606 272.956551 41.329134 275.527559 41.329134
+z
+" clip-path="url(#p75c73f1e1f)" style="fill: #ffffff; stroke: #171b1f; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 413.291339 41.329134
+C 415.862347 41.329134 418.3284 42.350606 420.146377 44.168584
+C 421.964354 45.986561 422.985827 48.452614 422.985827 51.023622
+C 422.985827 53.59463 421.964354 56.060683 420.146377 57.87866
+C 418.3284 59.696638 415.862347 60.71811 413.291339 60.71811
+C 410.72033 60.71811 408.254278 59.696638 406.4363 57.87866
+C 404.618323 56.060683 403.59685 53.59463 403.59685 51.023622
+C 403.59685 48.452614 404.618323 45.986561 406.4363 44.168584
+C 408.254278 42.350606 410.72033 41.329134 413.291339 41.329134
+z
+" clip-path="url(#p75c73f1e1f)" style="fill: #ffffff; stroke: #171b1f; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 93.373228 37.75748
+L 119.905512 37.75748
+" clip-path="url(#p75c73f1e1f)" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 93.373228 72.96378
+L 119.905512 72.96378
+" clip-path="url(#p75c73f1e1f)" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="137.76378" y="53.348386" transform="rotate(-0 137.76378 53.348386)">Σ</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="137.76378" y="27.326339" transform="rotate(-0 137.76378 27.326339)">v2.6</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="275.527559" y="53.348386" transform="rotate(-0 275.527559 53.348386)">Σ</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="275.527559" y="27.326339" transform="rotate(-0 275.527559 27.326339)">v2.7</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="413.291339" y="53.348386" transform="rotate(-0 413.291339 53.348386)">Σ</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="413.291339" y="27.326339" transform="rotate(-0 413.291339 27.326339)">v3.2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="49.492913" y="18.517323" transform="rotate(-0 49.492913 18.517323)">CatBoost</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="49.492913" y="40.28748" transform="rotate(-0 49.492913 40.28748)">bay 组均值（5 个）</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="49.492913" y="75.33978" transform="rotate(-0 49.492913 75.33978)">bern 组均值（9 个）</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 119.905512 37.75748
+Q 123.987402 42.094488 127.456283 45.780174
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 126.171224 41.496645
+L 127.456283 45.780174
+L 123.258424 44.238104
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="105.108661" y="30.949228" transform="rotate(-0 105.108661 30.949228)">35%</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 119.905512 72.96378
+Q 123.987402 64.289764 127.688447 56.425042
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 124.175621 59.192723
+L 127.688447 56.425042
+L 127.794896 60.895911
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="105.108661" y="66.155528" transform="rotate(-0 105.108661 66.155528)">65%</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 147.458268 51.023622
+Q 206.135433 51.023622 263.918171 51.023622
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 259.918171 49.023622
+L 263.918171 51.023622
+L 259.918171 53.023622
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="206.645669" y="43.383898" transform="rotate(-0 206.645669 43.383898)">90%</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 275.527559 86.740157
+Q 275.527559 74.23937 275.527559 62.63301
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 273.527559 66.63301
+L 275.527559 62.63301
+L 277.527559 66.63301
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="291.855118" y="76.549252" transform="rotate(-0 291.855118 76.549252)">10%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="275.527559" y="98.999646" transform="rotate(-0 275.527559 98.999646)">Transformer</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #565e64" x="275.527559" y="113.391496" transform="rotate(-0 275.527559 113.391496)">22 项输入，5 个成员取均值</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 285.222047 51.023622
+Q 343.899213 51.023622 401.681951 51.023622
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 397.681951 49.023622
+L 401.681951 51.023622
+L 397.681951 53.023622
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="344.409449" y="43.383898" transform="rotate(-0 344.409449 43.383898)">85%</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 413.291339 86.740157
+Q 413.291339 74.23937 413.291339 62.63301
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 411.291339 66.63301
+L 413.291339 62.63301
+L 415.291339 66.63301
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="429.618898" y="76.549252" transform="rotate(-0 429.618898 76.549252)">15%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="413.291339" y="98.999646" transform="rotate(-0 413.291339 98.999646)">RealMLP</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #565e64" x="413.291339" y="113.391496" transform="rotate(-0 413.291339 113.391496)">19 项输入，幂变换回归</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 422.985827 51.023622
+Q 433.190551 51.023622 442.500848 51.023622
+" style="fill: none; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 438.500848 49.023622
+L 442.500848 51.023622
+L 438.500848 53.023622
+z
+" style="fill: #171b1f; stroke: #171b1f; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #171b1f" x="474.519685" y="52.889386" transform="rotate(-0 474.519685 52.889386)">链式铁量</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.6px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: middle; fill: #1d5d8a" x="474.519685" y="68.652709" transform="rotate(-0 474.519685 68.652709)">外层 20%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: start; fill: #171b1f" x="15.307087" y="99.320882" transform="rotate(-0 15.307087 99.320882)">每个成员独立估计时长</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Noto Serif SC', 'SimSun', serif; text-anchor: start; fill: #565e64" x="15.307087" y="113.391496" transform="rotate(-0 15.307087 113.391496)">直接预测 40% + 时长修正预测 60%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p75c73f1e1f">
+   <rect x="0" y="0" width="510.23622" height="122.456693"/>
+  </clipPath>
+ </defs>
+</svg>
